@@ -39,4 +39,23 @@ def resumen(historial):
         "empates": contar_resultado(historial, "empate"),
         "porcentaje": porcentaje_victorias(historial),
         "favorita": jugada_favorita(historial),
+        "racha": racha_maxima(historial),
     }
+
+
+def racha_maxima(historial):
+    """Mayor cantidad de victorias seguidas del jugador."""
+    racha = 0
+    mejor = 0
+    for ronda in historial:
+        if ronda["resultado"] == "jugador":
+            racha += 1
+            mejor = max(mejor, racha)
+        else:
+            racha = 0
+    return mejor
+
+
+def partidas_ganadas(partidas, quien):
+    """Cuenta las partidas ganadas por 'jugador' o 'computadora' (usa filter)."""
+    return len(list(filter(lambda p: p["ganador"] == quien, partidas)))

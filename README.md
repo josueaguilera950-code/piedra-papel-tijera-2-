@@ -12,13 +12,15 @@
 Desarrollar un juego funcional de Piedra, Papel o Tijera donde el usuario juega contra la computadora, con validación de datos, múltiples rondas, marcador y estadísticas, aplicando diseño, programación estructurada, programación funcional y control de versiones.
 
 ## Descripción de funcionalidades
-1. **Partidas configurables:** se juega a 3, 5 o 7 victorias.
-2. **Validación de entrada:** acepta `piedra`, `papel`, `tijera` o las letras `p`, `a`, `t`; si es inválida, vuelve a preguntar.
-3. **Jugada aleatoria** de la computadora.
-4. **Decisión del ganador** de cada ronda (condicionales).
-5. **Marcador** actualizado en cada ronda (bucle de rondas).
-6. **Estadísticas** (victorias, derrotas, empates, porcentaje y jugada favorita) calculadas con `map`, `filter` y `sum`.
-7. **Jugar otra partida** sin cerrar el programa.
+1. **Menú principal:** jugar, ver reglas, ver historial y estadísticas, o salir.
+2. **Nombre del jugador** personalizado en los mensajes.
+3. **Partidas configurables:** se juega a 3, 5 o 7 victorias.
+4. **Validación de entrada:** acepta `piedra`, `papel`, `tijera` o las letras `p`, `a`, `t`; si es inválida, vuelve a preguntar.
+5. **Jugada aleatoria** de la computadora.
+6. **Decisión del ganador** de cada ronda (condicionales).
+7. **Marcador** actualizado en cada ronda (bucle de rondas).
+8. **Estadísticas** (victorias, derrotas, empates, porcentaje, jugada favorita y mayor racha) calculadas con `map`, `filter` y `sum`.
+9. **Historial de partidas** de la sesión y varias partidas sin cerrar el programa.
 
 ## Estructura del repositorio
 ```
