@@ -1,0 +1,16 @@
+flowchart TD
+    A([Inicio]) --> B[Mostrar bienvenida]
+    B --> C[Pedir victorias necesarias: 3, 5 o 7]
+    C --> D{¿Alguien alcanzó las victorias?}
+    D -- No --> E[Pedir jugada al usuario]
+    E --> F{¿Jugada válida?}
+    F -- No --> E
+    F -- Sí --> G[Computadora elige al azar]
+    G --> H[Determinar ganador de la ronda]
+    H --> I[Actualizar marcador e historial]
+    I --> D
+    D -- Sí --> J[Mostrar ganador de la partida]
+    J --> K[Mostrar estadísticas]
+    K --> L{¿Jugar otra vez?}
+    L -- Sí --> C
+    L -- No --> M([Fin])

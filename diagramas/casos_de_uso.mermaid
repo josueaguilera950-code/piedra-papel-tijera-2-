@@ -1,0 +1,22 @@
+flowchart LR
+    J((Jugador))
+    C((Computadora))
+    subgraph Sistema["Sistema Piedra, Papel o Tijera"]
+        U1[Elegir victorias necesarias]
+        U2[Elegir jugada]
+        U3[Validar jugada]
+        U4[Generar jugada aleatoria]
+        U5[Determinar ganador de ronda]
+        U6[Ver marcador]
+        U7[Ver estadísticas]
+        U8[Jugar otra partida]
+    end
+    J --> U1
+    J --> U2
+    J --> U6
+    J --> U7
+    J --> U8
+    U2 -.incluye.-> U3
+    C --> U4
+    U2 -.incluye.-> U5
+    U4 -.incluye.-> U5

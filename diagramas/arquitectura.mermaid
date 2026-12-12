@@ -1,0 +1,24 @@
+flowchart TB
+    subgraph Usuario
+        U[Jugador en consola]
+    end
+    subgraph Presentacion["Capa de presentación"]
+        I[interfaz.py<br/>entrada y salida]
+    end
+    subgraph Control["Capa de control"]
+        M[main.py<br/>bucle principal y coordinación]
+    end
+    subgraph Negocio["Capa de lógica"]
+        L[logica.py<br/>reglas y funciones puras]
+        E[estadisticas.py<br/>map, filter, sum]
+    end
+    subgraph Externo["Recursos externos"]
+        R[módulo random]
+        G[GitHub<br/>control de versiones]
+    end
+    U <--> I
+    I <--> M
+    M --> L
+    M --> E
+    L --> R
+    M -.código versionado.-> G
